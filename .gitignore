@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data & Models (if large)
+# models/*.h5
+# data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
